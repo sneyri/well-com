@@ -6,8 +6,8 @@ class PagesController {
         this.navigations = loadJson('navigation');
     }
 
-    renderPage = (res, title) => {
-        res.render('index', {
+    renderPage = (res, title, page) => {
+        res.render(page, {
             title: title,
             services: this.services,
             navigations: this.navigations
@@ -15,15 +15,15 @@ class PagesController {
     }
 
     home = (req, res) => {
-        this.renderPage(res, 'ВЭЛЛКОМ');
+        this.renderPage(res, 'ВЭЛЛКОМ', 'pages/index');
     }
 
     individuals = (req, res) => {
-        this.renderPage(res, 'Для частных лиц');
+        this.renderPage(res, 'Для частных лиц', 'pages/private');
     }
 
     business = (req, res) => {
-        this.renderPage(res, 'Для бизнеса');
+        this.renderPage(res, 'Для бизнеса', 'pages/dlya-businessa');
     }
 }
 

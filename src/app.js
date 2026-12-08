@@ -1,4 +1,5 @@
 import express from 'express';
+import expressLayouts from 'express-ejs-layouts';
 
 import pagesRouter from './routes/pages.routes.js'
 
@@ -9,6 +10,9 @@ app.use(express.static('public'));
 
 app.set('view engine', 'ejs');
 app.set('views', './views');
+
+app.use(expressLayouts);
+app.set('layout', 'layout');
 
 app.use('/', pagesRouter);
 
