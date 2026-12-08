@@ -5,11 +5,11 @@
     },
     {
         "title": "Для частных лиц",
-        "url": "/individuals"
+        "url": "/private"
     },
     {
         "title": "Для бизнеса",
-        "url": "/buisiness"
+        "url": "/dlya-businessa"
     }
 ]
     
