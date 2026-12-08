@@ -1,3 +1,8 @@
+import {
+    notFound,
+    errorHandler
+} from './middlewares/errors.middleware.js';
+
 import express from 'express';
 import expressLayouts from 'express-ejs-layouts';
 
@@ -15,5 +20,8 @@ app.use(expressLayouts);
 app.set('layout', 'layout');
 
 app.use('/', pagesRouter);
+
+app.use(notFound);
+app.use(errorHandler);
 
 export default app;
