@@ -7,8 +7,11 @@ import express from 'express';
 import expressLayouts from 'express-ejs-layouts';
 
 import pagesRouter from './routes/pages.routes.js'
+import loadJson from './utils/loadJson.js';
 
 const app = express();
+
+app.locals.navigations = loadJson('navigation')
 
 app.use(express.json());
 app.use(express.static('public'));

@@ -1,0 +1,11 @@
+<li class="navigation__element">
+    <a href="<%= item.url %>"><%= item.title %></a>
+
+    <% if (item.children?.length > 0) { %>
+        <ul class="navigation__list">
+            <% for (const child of item.children) { %>
+                <%- include('./navigation-item', { item: child }) %>
+            <% } %>
+        </ul>
+    <% } %>
+</li>

@@ -1,0 +1,9 @@
+<nav class="navigation">
+    <ul class="navigation__list">
+
+        <% console.log(navigations, Array.isArray(navigations)) %>
+        <% for (const item of navigations) { %>
+            <%- include('./navigation-item', {item}) %>
+        <% } %>
+    </ul>
+</nav>
