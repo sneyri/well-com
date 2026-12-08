@@ -1,5 +1,8 @@
 <li class="navigation__element">
-    <a href="<%= item.url %>"><%= item.title %></a>
+    <a href="<%= item.url %>"
+        class="<%= currentPath === item.url ? 'active' : '' %>">
+        <%= item.title %>
+    </a>
 
     <% if (item.children?.length > 0) { %>
         <ul class="navigation__list">

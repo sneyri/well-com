@@ -1,0 +1,44 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background: var(--color-background);
+    color: var(--color-text);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--color-text-muted);
+}
+
+.container {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 12px;
+}
+
+button {
+    background: var(--color-primary);
+    color: var(--color-white);
+
+    border-radius: 15px;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover {
+    background: var(--gradient-primary);
+}

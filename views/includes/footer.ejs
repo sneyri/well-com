@@ -1,1 +1,15 @@
-<h2>Footer</h2>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__contacts">
+            <a href="tel:<%= contacts.phone %>">
+                <%= contacts.phoneDisplay %>
+            </a>
+
+            <a href="mailto:<%= contacts.email %>">
+                <%= contacts.email %>
+            </a>
+
+            <p><%= contacts.location %></p>
+        </div>
+    </div>
+</footer>
