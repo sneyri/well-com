@@ -1,15 +1,23 @@
 <footer class="footer">
     <div class="container">
         <div class="footer__contacts">
-            <a href="tel:<%= contacts.phone %>">
+            <img class="footer__image" src="/images/logo.svg" alt="ВЭЛЛКОМ">
+
+            <span><%= contacts.location %></span>
+
+            <span href="tel:<%= contacts.phone %>">
                 <%= contacts.phoneDisplay %>
-            </a>
+            </span>
 
-            <a href="mailto:<%= contacts.email %>">
+            <span href="mailto:<%= contacts.email %>">
                 <%= contacts.email %>
-            </a>
-
-            <p><%= contacts.location %></p>
+            </span>
         </div>
+
+        <% for (const item of navigations) { %>
+            <% if (item.children?.length > 0) { %>
+                <%- include('../components/footer/footer-block', { item }) %>
+            <% } %>
+        <% } %>
     </div>
 </footer>

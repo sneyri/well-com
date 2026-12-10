@@ -1,0 +1,9 @@
+<div class="footer__block">
+    <h2><%= item.title %></h2>
+
+    <% for (const link of item.children) { %>
+        <a href="<%= link.url %>">
+            <%= link.title %>
+        </a>
+    <% } %>
+</div>

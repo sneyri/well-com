@@ -54,17 +54,15 @@
 }
 
 @media (min-width: 758px) {
+    .header__burger-btn {
+        display: none;
+    }
+
     .header > .container {
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
 
         padding: 20px 30px;
-    }
-}
-
-@media (min-width: 993px) {
-    .header__burger-btn {
-        display: none;
     }
 }
