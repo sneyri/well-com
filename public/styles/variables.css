@@ -5,17 +5,11 @@
 
     --color-white: #ffffff;
     --color-background: #ffffff;
-    --color-surface: #f2f7f9;
 
     --color-text: #0e0e0e;
     --color-text-muted: #505050;
 
     --color-border: #e0e0e0;
-    --color-hover: #e8fbff;
-
-    --color-success: #28a745;
-    --color-error: #dc3545;
-    --color-warning: #ffc107;
 
     --gradient-primary: linear-gradient(
         85.41deg,

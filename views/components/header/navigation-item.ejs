@@ -1,6 +1,6 @@
 <li class="navigation__element">
     <a href="<%= item.url %>"
-        class="<%= currentPath === item.url ? 'active' : '' %>">
+        class="navigation__link<%= currentPath === (item.url.replace(/\/+$/, '') || '/') ? ' navigation__link--active' : '' %>">
         <%= item.title %>
     </a>
 

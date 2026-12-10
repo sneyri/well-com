@@ -29,16 +29,9 @@ a:hover {
 }
 
 button {
-    background: var(--color-primary);
-    color: var(--color-white);
-
-    border-radius: 15px;
-    padding: 10px 16px;
     border: none;
-    cursor: pointer;
-    font: inherit;
 }
 
 button:hover {
-    background: var(--gradient-primary);
+    cursor: pointer;
 }

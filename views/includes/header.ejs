@@ -1,16 +1,22 @@
 <header class="header">
     <div class="container">
+        <button class="header__burger-btn" type="button" aria-label="Открыть меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+
         <a href="/">
-            <img src="/images/logo.svg" alt="logo">
+            <img src="/images/logo.svg" alt="ВЭЛЛКОМ">
         </a>
 
         <div class="header__contacts">
             <a href="tel:<%= contacts.phone %>"><%= contacts.phoneDisplay %></a>
-            <button type="button">Заказать звонок</button>
+            <button class="header__contact-btn" type="button">Заказать звонок</button>
         </div>
 
         <div class="header__account">
-            <a href="<%= contacts.accountUrl %>">Личный кабинет</a>
+            <a href="#">Личный кабинет</a>
         </div>
     </div>
 

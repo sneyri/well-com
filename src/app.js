@@ -1,32 +1,28 @@
-import {
-    notFound,
-    errorHandler
-} from './middlewares/errors.middleware.js';
-
 import express from 'express';
 import expressLayouts from 'express-ejs-layouts';
+import { fileURLToPath } from 'node:url';
 
-import pagesRouter from './routes/pages.routes.js'
+import { errorHandler, notFound } from './middlewares/errors.middleware.js';
+import pagesRouter from './routes/pages.routes.js';
 import loadJson from './utils/loadJson.js';
 
 const app = express();
 
-app.locals.navigations = loadJson('navigation')
-app.locals.contacts = loadJson('contacts')
+app.locals.navigations = loadJson('navigation');
+app.locals.contacts = loadJson('contacts');
 
-app.use(express.json());
-app.use(express.static('public'));
+app.use(express.static(fileURLToPath(new URL('../public', import.meta.url))));
 
 app.set('view engine', 'ejs');
-app.set('views', './views');
+app.set('views', fileURLToPath(new URL('../views', import.meta.url)));
 
 app.use(expressLayouts);
 app.set('layout', 'layout');
 
 app.use((req, res, next) => {
-    res.locals.currentPath = req.path;
+    res.locals.currentPath = req.path.replace(/\/+$/, '') || '/';
     next();
-})
+});
 
 app.use('/', pagesRouter);
 

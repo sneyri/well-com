@@ -27,12 +27,12 @@
     border-radius: 15px;
 }
 
-.navigation__element > a.active {
+.navigation__link--active {
     color: var(--color-primary);
     font-weight: 600;
 }
 
-.navigation__element > a {
+.navigation__link {
     display: block;
     padding: 10px 16px;
 }
