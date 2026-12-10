@@ -1,10 +1,5 @@
 [
     {
-        "title": "Главная",
-        "url": "/",
-        "children": []
-    },
-    {
         "title": "Компания",
         "url": "/about/",
         "children": [

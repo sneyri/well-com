@@ -14,10 +14,20 @@
             </span>
         </div>
 
-        <% for (const item of navigations) { %>
-            <% if (item.children?.length > 0) { %>
-                <%- include('../components/footer/footer-block', { item }) %>
-            <% } %>
+        <%
+            const footerOrder = [
+                "Для частных лиц",
+                "Для бизнеса",
+                "Компания"
+            ];
+
+            const footerItems = footerOrder
+                .map(title => navigations.find(item => item.title === title))
+                .filter(Boolean);
+        %>
+
+        <% for (const item of footerItems) { %>
+            <%- include('../components/footer/footer-block', { item }) %>
         <% } %>
     </div>
 </footer>

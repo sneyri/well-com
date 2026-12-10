@@ -16,6 +16,10 @@ class PagesController {
     business = (req, res) => {
         this.renderPage(res, 'Для бизнеса', 'pages/dlya-businessa');
     };
+
+    about = (req, res) => {
+        this.renderPage(res, 'Компания', 'pages/about');
+    };
 }
 
 export default new PagesController();
