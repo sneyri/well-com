@@ -17,9 +17,6 @@
 }
 
 .navigation__element > .navigation__list {
-    display: none;
-    position: static;
-
     background-color: var(--color-background);
     border: 1px solid var(--color-border);
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
@@ -37,12 +34,7 @@
     padding: 10px 16px;
 }
 
-.navigation__element:hover > .navigation__list,
-.navigation__element:focus-within > .navigation__list {
-    display: block;
-}
-
-@media (min-width: 758px) {
+@media (width >= 758px) {
     .navigation > .navigation__list {
         flex-direction: row;
         justify-content: center;
@@ -50,10 +42,47 @@
     }
 
     .navigation__element > .navigation__list {
+        display: none;
         position: absolute;
         top: 100%;
         left: 0;
         z-index: 10;
         min-width: 280px;
+    }
+
+    .navigation__element:hover > .navigation__list,
+    .navigation__element:focus-within > .navigation__list {
+        display: block;
+    }
+}
+
+@media (width < 758px) {
+    .navigation {
+        position: fixed;
+        inset: var(--navigation-top, auto) 0 0;
+        z-index: 10;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        visibility: hidden;
+        transform: translateX(-100%);
+        border-top: 1px solid var(--color-border);
+        background-color: var(--color-white);
+        transition: transform 0.3s ease, visibility 0s linear 0.3s;
+    }
+
+    .navigation.nav--open {
+        visibility: visible;
+        transform: translateX(0);
+        transition-delay: 0s;
+    }
+
+    .body--locked {
+        overflow: hidden;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navigation {
+        transition: none;
     }
 }
