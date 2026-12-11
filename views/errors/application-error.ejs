@@ -1,0 +1,15 @@
+<section class="application-error">
+    <div class="container">
+        <h1>Не удалось отправить заявку</h1>
+
+        <p>Проверьте правильность заполнения формы:</p>
+
+        <ul class="application-error__list">
+            <% for (const error of errors) { %>
+                <li><%= error %></li>
+            <% } %>
+        </ul>
+
+        <a href="/">Вернуться на главную</a>
+    </div>
+</section>

@@ -1,0 +1,30 @@
+.thanks {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.thanks h1 {
+    margin-bottom: 20px;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 600;
+}
+
+.thanks p {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.thanks__link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+
+    background: var(--color-primary, #009fc7);
+    color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.thanks__link:hover {
+    opacity: 0.8;
+}

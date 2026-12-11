@@ -1,0 +1,44 @@
+.application-error {
+    padding: 60px 0;
+}
+
+.application-error h1 {
+    margin-bottom: 16px;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 600;
+}
+
+.application-error p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.application-error__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 20px 20px 20px 40px;
+    margin-bottom: 24px;
+
+    background: #fff1f1;
+    border: 1px solid #ffcaca;
+    border-radius: 12px;
+    color: #b91c1c;
+}
+
+.application-error a {
+    display: inline-block;
+    padding: 12px 24px;
+
+    background: var(--color-primary, #009fc7);
+    color: #fff;
+    border-radius: 12px;
+
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.application-error a:hover {
+    opacity: 0.8;
+}
