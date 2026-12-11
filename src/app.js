@@ -10,6 +10,7 @@ const app = express();
 
 app.locals.navigations = loadJson('navigation');
 app.locals.contacts = loadJson('contacts');
+app.locals.socialLinks = loadJson('social-links');
 
 app.use(express.static(fileURLToPath(new URL('../public', import.meta.url))));
 

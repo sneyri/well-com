@@ -1,5 +1,3 @@
-import loadJson from '../utils/loadJson.js';
-
 class PagesController {
     renderPage = (res, title, page) => {
         res.render(page, { title });

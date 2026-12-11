@@ -12,6 +12,8 @@
             <span href="mailto:<%= contacts.email %>">
                 <%= contacts.email %>
             </span>
+
+            <%- include('../components/social-links', { links: socialLinks.footer }) %>
         </div>
 
         <%

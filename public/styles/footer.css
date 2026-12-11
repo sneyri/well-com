@@ -34,6 +34,22 @@
     color: #00a5cf;
 }
 
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+    list-style: none;
+    margin-top: 11px;
+}
+
+.social-links__link {
+    display: block;
+}
+
+.social-links__icon {
+    display: block;
+}
+
 @media (max-width: 768px) {
     .footer .container {
         grid-template-columns: 1fr;

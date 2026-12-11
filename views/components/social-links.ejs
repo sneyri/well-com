@@ -1,0 +1,13 @@
+<ul class="social-links" aria-label="Социальные сети" role="list">
+    <% for (const link of links) { %>
+        <li>
+            <a class="social-links__link" href="<%= link.url %>" target="_blank" rel="noopener noreferrer nofollow">
+                <% if (link.icon) { %>
+                    <img class="social-links__icon" src="/images/<%= link.icon %>" alt="<%= link.name %>" width="40" height="40">
+                <% } else { %>
+                    <%= link.name %>
+                <% } %>
+            </a>
+        </li>
+    <% } %>
+</ul>

@@ -1,0 +1,35 @@
+{
+    "footer": [
+        {
+            "name": "ВКонтакте",
+            "url": "https://vk.com/wellcomml",
+            "icon": "social-vk.svg"
+        },
+        {
+            "name": "Одноклассники",
+            "url": "https://ok.ru/wellcomml",
+            "icon": "social-ok.svg"
+        },
+        {
+            "name": "Telegram",
+            "url": "https://t.me/wellcomml",
+            "icon": "social-telegram.svg"
+        }
+    ],
+    "contacts": [
+        {
+            "name": "MAX",
+            "url": "https://max.ru/join/ftW_CDQJIBoiZiucjJsnORDs9wJ8QRA6qaM57OZ4SJ8"
+        }
+    ],
+    "channels": [
+        {
+            "name": "Topotoon во ВКонтакте",
+            "url": "https://vk.com/topotoon_tv"
+        },
+        {
+            "name": "Зоопарк во ВКонтакте",
+            "url": "https://vk.com/zooparktv"
+        }
+    ]
+}
