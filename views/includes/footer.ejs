@@ -5,13 +5,13 @@
 
             <span><%= contacts.location %></span>
 
-            <span href="tel:<%= contacts.phone %>">
+            <a href="tel:<%= contacts.phone %>">
                 <%= contacts.phoneDisplay %>
-            </span>
+            </a>
 
-            <span href="mailto:<%= contacts.email %>">
+            <a href="mailto:<%= contacts.email %>">
                 <%= contacts.email %>
-            </span>
+            </a>
 
             <%- include('../components/social-links', { links: socialLinks.footer }) %>
         </div>
