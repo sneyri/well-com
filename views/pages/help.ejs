@@ -1,0 +1,16 @@
+<section class="info-page">
+    <%- include('../components/info-page-heading', { parent: null, title }) %>
+
+    <div class="faq">
+        <% for (const topic of topics) { %>
+            <details class="faq__item">
+                <summary class="faq__question"><%= topic.question %></summary>
+                <p class="faq__answer"><%= topic.answer %></p>
+            </details>
+        <% } %>
+    </div>
+
+    <ul class="info-page__links">
+        <li><a href="/contacts/">Связаться с поддержкой</a></li>
+    </ul>
+</section>

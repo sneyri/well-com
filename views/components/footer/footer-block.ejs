@@ -2,8 +2,12 @@
     <h2><%= item.title %></h2>
 
     <% for (const link of item.children) { %>
-        <a href="<%= link.url %>">
-            <%= link.title %>
-        </a>
+        <% if (link.url) { %>
+            <a href="<%= link.url %>">
+                <%= link.title %>
+            </a>
+        <% } else { %>
+            <span><%= link.title %></span>
+        <% } %>
     <% } %>
 </div>

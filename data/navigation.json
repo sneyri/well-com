@@ -5,15 +5,15 @@
         "children": [
             {
                 "title": "Контакты",
-                "url": "#"
+                "url": "/contacts/"
             },
             {
                 "title": "Вакансии",
-                "url": "#"
+                "url": "/about/vacancy/"
             },
             {
                 "title": "Документы",
-                "url": "#"
+                "url": "/about/documents/"
             }
         ]
     },
@@ -23,35 +23,35 @@
         "children": [
             {
                 "title": "Вэллкомбо",
-                "url": "#"
+                "url": "/private/wellcombo/"
             },
             {
                 "title": "Интернет",
-                "url": "#"
+                "url": "/private/internet/"
             },
             {
                 "title": "Кабельное ТВ в квартиру",
-                "url": "#"
+                "url": "/private/tv/"
             },
             {
                 "title": "Умный домофон",
-                "url": "#"
+                "url": "/private/domofon/"
             },
             {
                 "title": "Видеонаблюдение",
-                "url": "#"
+                "url": "/private/videonablyudenie/"
             },
             {
                 "title": "Акции",
-                "url": "#"
+                "url": "/private/promotions/"
             },
             {
                 "title": "Тарифы",
-                "url": "#"
+                "url": "/private/tariffs/"
             },
             {
                 "title": "Социальные тарифы",
-                "url": "#"
+                "url": "/private/socialnye-tarify/"
             }
         ]
     },
@@ -61,20 +61,28 @@
         "children": [
             {
                 "title": "Интернет для бизнеса",
-                "url": "#"
+                "url": "/dlya-businessa/internet-dlya-biznesa/"
             },
             {
                 "title": "Автоматизация бизнеса",
-                "url": "#"
+                "url": "/dlya-businessa/avtomatizatsiya-biznesa/"
             },
             {
-                "title": "Аренда каналов и связи",
-                "url": "#"
+                "title": "Аренда каналов связи",
+                "url": "/dlya-businessa/arenda-kanalov-svyazi/"
             },
             {
                 "title": "СМР и ПИР в слаботочных системах",
-                "url": "#"
+                "url": "/dlya-businessa/smr/"
             }
         ]
+    },
+    {
+        "title": "Помощь",
+        "url": "/help/"
+    },
+    {
+        "title": "Контакты",
+        "url": "/contacts/"
     }
 ]

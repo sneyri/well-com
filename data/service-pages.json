@@ -1,0 +1,91 @@
+{
+    "/about/vacancy/": {
+        "links": [
+            {
+                "title": "Связаться с компанией",
+                "url": "/contacts/"
+            }
+        ]
+    },
+    "/about/documents/": {
+        "links": [
+            {
+                "title": "Политика конфиденциальности",
+                "url": "https://well-comm.ru/upload/iblock/aa6/7uths2xi2fb1rd3yae5mxgsrc80nrxyz/Politika-konfidentsialnosti-dlya-sayta-OOO-VELLKOM_L_05.06.2025.pdf"
+            },
+            {
+                "title": "Условия оказания услуг кабельного телевидения",
+                "url": "https://well-comm.ru/upload/iblock/e85/f07c2qyz53w66zi991ofa0l4u9tmlyig/Usloviya-okazaniya-uslugi-svyazi-dlya-kabelnogo-veshchaniya.pdf"
+            }
+        ]
+    },
+    "/private/wellcombo/": {
+        "description": "Тарифы на домашний интернет для абонентов телевидения ВЭЛЛКОМ.",
+        "links": [
+            {
+                "title": "Тарифы",
+                "url": "/private/tariffs/"
+            }
+        ]
+    },
+    "/private/internet/": {
+        "description": "Безлимитный домашний интернет.",
+        "links": [
+            {
+                "title": "Тарифы",
+                "url": "/private/tariffs/"
+            }
+        ]
+    },
+    "/private/tv/": {
+        "description": "Кабельное телевидение для квартир. Для приёма цифровых каналов нужен телевизор с поддержкой DVB-C или совместимая приставка."
+    },
+    "/private/domofon/": {
+        "description": "Принимайте вызовы домофона и смотрите видео с подъездной камеры в приложении."
+    },
+    "/private/videonablyudenie/": {
+        "description": "Просматривайте видео с камер онлайн и возвращайтесь к записям в архиве."
+    },
+    "/private/promotions/": {
+        "links": [
+            {
+                "title": "Уточнить действующие предложения",
+                "url": "/contacts/"
+            }
+        ]
+    },
+    "/private/tariffs/": {
+        "description": "Тарифы для домашнего интернета, умного домофона и видеонаблюдения.",
+        "links": [
+            {
+                "title": "Вэллкомбо",
+                "url": "/private/wellcombo/"
+            },
+            {
+                "title": "Социальные тарифы",
+                "url": "/private/socialnye-tarify/"
+            }
+        ]
+    },
+    "/private/socialnye-tarify/": {
+        "description": "Для подключения социального тарифа понадобятся заявление и документ, подтверждающий инвалидность.",
+        "links": [
+            {
+                "title": "Уточнить порядок подключения",
+                "url": "/contacts/"
+            }
+        ]
+    },
+    "/dlya-businessa/internet-dlya-biznesa/": {
+        "description": "Безлимитный интернет для офисов, магазинов, складов и других коммерческих помещений."
+    },
+    "/dlya-businessa/avtomatizatsiya-biznesa/": {
+        "description": "ВЭЛЛКОМ ИТС сопровождает и дорабатывает решения 1С для бизнеса."
+    },
+    "/dlya-businessa/arenda-kanalov-svyazi/": {
+        "description": "Выделенные каналы связи на базе собственной волоконно-оптической сети."
+    },
+    "/dlya-businessa/smr/": {
+        "description": "Строительно-монтажные и пусконаладочные работы для слаботочных систем."
+    }
+}

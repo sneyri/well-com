@@ -1,0 +1,15 @@
+<section class="info-page">
+    <%- include('../components/info-page-heading', { parent, title }) %>
+
+    <% if (page.description) { %>
+        <p class="info-page__intro"><%= page.description %></p>
+    <% } %>
+
+    <% if (page.links?.length) { %>
+        <ul class="info-page__links">
+            <% for (const link of page.links) { %>
+                <li><a href="<%= link.url %>"><%= link.title %></a></li>
+            <% } %>
+        </ul>
+    <% } %>
+</section>

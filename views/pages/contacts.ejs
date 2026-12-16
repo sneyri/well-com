@@ -1,0 +1,24 @@
+<section class="info-page">
+    <%- include('../components/info-page-heading', { parent: null, title }) %>
+
+    <dl class="info-page__contacts">
+        <div>
+            <dt>Адрес</dt>
+            <dd><%= page.region %>, <%= contacts.location %></dd>
+        </div>
+        <div>
+            <dt>Часы работы</dt>
+            <dd><%= page.hours %></dd>
+        </div>
+        <div>
+            <dt>Телефон</dt>
+            <dd><a href="tel:<%= contacts.phone %>"><%= contacts.phoneDisplay %></a></dd>
+        </div>
+        <div>
+            <dt>Электронная почта</dt>
+            <dd><a href="mailto:<%= contacts.email %>"><%= contacts.email %></a></dd>
+        </div>
+    </dl>
+
+    <button class="header__contact-btn" type="button" data-dialog-title="Заказать звонок">Заказать звонок</button>
+</section>

@@ -1,8 +1,12 @@
 <li class="navigation__element">
-    <a href="<%= item.url %>"
-        class="navigation__link<%= currentPath === (item.url.replace(/\/+$/, '') || '/') ? ' navigation__link--active' : '' %>">
-        <%= item.title %>
-    </a>
+    <% if (item.url) { %>
+        <a href="<%= item.url %>"
+            class="navigation__link<%= currentPath === (item.url.replace(/\/+$/, '') || '/') ? ' navigation__link--active' : '' %>">
+            <%= item.title %>
+        </a>
+    <% } else { %>
+        <span class="navigation__link"><%= item.title %></span>
+    <% } %>
 
     <% if (item.children?.length > 0) { %>
         <ul class="navigation__list">

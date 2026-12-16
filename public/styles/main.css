@@ -10,5 +10,6 @@
 @import url('./dialog.css');
 
 /* Страницы */
+@import url('./info-page.css');
 @import url('./error.css');
 @import url('./thanks.css');
