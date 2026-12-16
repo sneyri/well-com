@@ -50,6 +50,12 @@
     display: block;
 }
 
+.copirite {
+    grid-column: 1 / -1;
+    text-align: center;
+    width: 100%;
+}
+
 @media (max-width: 768px) {
     .footer .container {
         grid-template-columns: 1fr;

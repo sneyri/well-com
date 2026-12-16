@@ -13,7 +13,13 @@
                 <%= contacts.email %>
             </a>
 
+            
+
             <%- include('../components/social-links', { links: socialLinks.footer }) %>
+
+            <a href="https://lk.well-comm.ru/">
+                Личный кабинет
+            </a>
         </div>
 
         <%
@@ -31,5 +37,9 @@
         <% for (const item of footerItems) { %>
             <%- include('../components/footer/footer-block', { item }) %>
         <% } %>
+
+        <div class="copirite">
+            <span>2005-2026 © Все права защищены</span>
+        </div>
     </div>
 </footer>
