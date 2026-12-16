@@ -3,14 +3,14 @@
 }
 
 .application-error h1 {
-    margin-bottom: 16px;
-    font-size: clamp(24px, 4vw, 36px);
-    font-weight: 600;
+    margin-bottom: var(--space-md);
+    font-size: var(--font-size-page-title);
+    font-weight: var(--font-weight-semibold);
 }
 
 .application-error p {
     margin-bottom: 20px;
-    color: #666;
+    color: var(--color-text-secondary);
 }
 
 .application-error__list {
@@ -23,22 +23,22 @@
 
     background: #fff1f1;
     border: 1px solid #ffcaca;
-    border-radius: 12px;
+    border-radius: var(--radius-md);
     color: #b91c1c;
 }
 
 .application-error a {
     display: inline-block;
-    padding: 12px 24px;
+    padding: 12px var(--space-lg);
 
-    background: var(--color-primary, #009fc7);
-    color: #fff;
-    border-radius: 12px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--radius-md);
 
     text-decoration: none;
-    transition: opacity 0.2s;
+    transition: opacity var(--transition-fast);
 }
 
 .application-error a:hover {
-    opacity: 0.8;
+    opacity: var(--opacity-action-hover);
 }

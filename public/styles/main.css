@@ -1,9 +1,14 @@
-@import url('./base.css');
+/* Глобальные стили */
 @import url('./variables.css');
 @import url('./reset.css');
+@import url('./base.css');
+
+/* Компоненты */
 @import url('./header.css');
-@import url('./footer.css');
 @import url('./navigation.css');
+@import url('./footer.css');
 @import url('./dialog.css');
+
+/* Страницы */
 @import url('./error.css');
 @import url('./thanks.css');

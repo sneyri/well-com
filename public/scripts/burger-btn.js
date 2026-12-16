@@ -1,6 +1,6 @@
 const burgerButton = document.querySelector('.header__burger-btn');
 const navigation = document.getElementById('main-navigation');
-const mobileViewport = window.matchMedia('(width < 758px)');
+const mobileViewport = window.matchMedia('(width <= 768px)');
 
 function setMenuOpen(isOpen) {
     if (isOpen) {

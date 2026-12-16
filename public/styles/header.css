@@ -9,11 +9,8 @@
     background: var(--color-primary);
     color: var(--color-white);
 
-    border-radius: 15px;
-    padding: 10px 16px;
-    border: none;
-    cursor: pointer;
-    font: inherit;
+    border-radius: var(--radius-lg);
+    padding: 10px var(--space-md);
 }
 
 .header__contact-btn:hover {
@@ -37,7 +34,7 @@
     width: 30px;
     height: 3px;
     background-color: var(--color-text);
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    transition: transform var(--transition-menu) ease, opacity var(--transition-menu) ease;
 }
 
 .header__burger-btn[aria-expanded="true"] .header__burger-line:first-child {
@@ -66,14 +63,14 @@
     gap: 12px;
 }
 
-@media (width < 758px) {
+@media (width <= 768px) {
     .header__upper {
         width: 100%;
         padding: 10px;
     }
 }
 
-@media (width >= 758px) {
+@media (width > 768px) {
     .header__burger-btn {
         display: none;
     }

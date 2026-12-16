@@ -5,26 +5,26 @@
 
 .thanks h1 {
     margin-bottom: 20px;
-    font-size: clamp(24px, 4vw, 36px);
-    font-weight: 600;
+    font-size: var(--font-size-page-title);
+    font-weight: var(--font-weight-semibold);
 }
 
 .thanks p {
     margin-bottom: 10px;
-    color: #666;
+    color: var(--color-text-secondary);
 }
 
 .thanks__link {
     display: inline-block;
     margin-top: 20px;
-    padding: 12px 24px;
+    padding: 12px var(--space-lg);
 
-    background: var(--color-primary, #009fc7);
-    color: #fff;
-    border-radius: 12px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--radius-md);
     text-decoration: none;
 }
 
 .thanks__link:hover {
-    opacity: 0.8;
+    opacity: var(--opacity-action-hover);
 }
