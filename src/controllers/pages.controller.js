@@ -1,5 +1,6 @@
 import loadJson from '../utils/loadJson.js';
 
+const privateCards = loadJson('private-cards');
 const servicePages = loadJson('service-pages');
 const helpTopics = loadJson('help');
 const contactPage = loadJson('contact-page');
@@ -10,7 +11,7 @@ class PagesController {
     };
 
     home = (req, res) => {
-        this.renderPage(res, 'ВЭЛЛКОМ', 'pages/index');
+        res.render('pages/index', { title: 'ВЭЛЛКОМ', privateCards });
     };
 
     individuals = (req, res) => {

@@ -1,3 +1,11 @@
 <div class="container main__content">
-    <img src="/images/logo.svg" alt="лого">
+    <section class="private">
+        <h2>Для частных лиц</h2>
+
+        <div class="private__cards">
+            <% for (const card of privateCards) { %>
+                <%- include('../components/index/card', { card }) %>
+            <% } %>
+        </div>
+    </section>
 </div>
