@@ -1,11 +1,14 @@
-<div class="container main__content">
-    <section class="private">
-        <h2>Для частных лиц</h2>
+<section class="hero">
+    <% for (const [index, image] of home.slides.entries()) { %>
+        <img class="hero__photo <%= index === 0 ? 'current' : '' %>" src="<%= image %>" alt="">
+    <% } %>
+    <div class="container">
+        <h1><img src="/img/main_title_logo.svg" alt="ВЭЛЛКОМ"></h1>
+        <p>Лучшее решение</p>
+        <button class="btn" data-dialog-title="Оформить заявку">Подключиться</button>
+    </div>
+</section>
 
-        <div class="private__cards">
-            <% for (const card of privateCards) { %>
-                <%- include('../components/index/card', { card }) %>
-            <% } %>
-        </div>
-    </section>
-</div>
+<%- include('../components/advantages', { advantages: home.advantages }) %>
+<%- include('../components/cards', { heading: 'Для частных лиц', cards: privateCards, variant: 'private' }) %>
+<%- include('../components/cards', { heading: 'Услуги для бизнеса', cards: businessCards, variant: 'business' }) %>

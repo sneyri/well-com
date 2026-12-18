@@ -1,28 +1,8 @@
-<dialog class="dialog" aria-labelledby="dialog-title">
+<dialog id="application-dialog" class="dialog" aria-labelledby="dialog-title">
+    <button class="dialog__close-btn" type="button" aria-label="Закрыть окно" data-close>×</button>
     <h2 id="dialog-title" class="dialog__title">Заказать звонок</h2>
-
-    <button class="dialog__close-btn" type="button" aria-label="Закрыть окно">
-        ×
-    </button>
-
-    <form class="dialog__form" action="/applications/" method="POST">
-        <label class="dialog__field">
-            Ваше имя
-            <input type="text" name="name" placeholder="Иван" autocomplete="given-name" maxlength="100" required>
-        </label>
-
-        <label class="dialog__field">
-            Номер телефона
-            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" maxlength="25" required>
-        </label>
-
-        <label class="dialog__consent">
-            <input type="checkbox" name="consent" value="yes" required>
-            Согласен на обработку персональных данных
-        </label>
-
-        <button class="dialog__submit-btn" type="submit">
-            Отправить заявку
-        </button>
-    </form>
+    <p class="dialog__selection" hidden></p>
+    <%- include('form', { subject: 'Заказать звонок' }) %>
 </dialog>
+<%- include('cookie') %>
+<button class="btn scroll-up" type="button" hidden aria-label="Наверх"><img src="/img/svg_top.svg" alt=""></button>

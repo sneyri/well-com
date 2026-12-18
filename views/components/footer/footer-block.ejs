@@ -1,13 +1,4 @@
 <div class="footer__block">
-    <h2><%= item.title %></h2>
-
-    <% for (const link of item.children) { %>
-        <% if (link.url) { %>
-            <a href="<%= link.url %>">
-                <%= link.title %>
-            </a>
-        <% } else { %>
-            <span><%= link.title %></span>
-        <% } %>
-    <% } %>
+    <h2><a href="<%= item.url %>"><%= item.footer || item.title %></a></h2>
+    <%- include('../links', { links: item.children }) %>
 </div>

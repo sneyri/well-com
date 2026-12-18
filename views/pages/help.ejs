@@ -1,16 +1,15 @@
-<section class="info-page">
-    <%- include('../components/info-page-heading', { parent: null, title }) %>
-
-    <div class="faq">
-        <% for (const topic of topics) { %>
-            <details class="faq__item">
-                <summary class="faq__question"><%= topic.question %></summary>
-                <p class="faq__answer"><%= topic.answer %></p>
-            </details>
-        <% } %>
-    </div>
-
-    <ul class="info-page__links">
-        <li><a href="/contacts/">Связаться с поддержкой</a></li>
-    </ul>
+<img class="banner" src="<%= page.image %>" alt="">
+<%- include('../components/breadcrumbs', { parent: null, title }) %>
+<section class="block" data-tabs>
+    <h1 class="container section-title"><%= title %></h1>
+    <%- include('../components/tabs', { tabs: page.tabs }) %>
+    <% for (const [index, tab] of page.tabs.entries()) { %>
+        <div data-panel <%= index ? 'hidden' : '' %>>
+            <% for (const section of tab.sections) { %>
+                <% const questions = section.service ? services[section.service].questions : section.questions; %>
+                <%- include('../components/questions', { questions, heading: section.title }) %>
+            <% } %>
+        </div>
+    <% } %>
+    <div class="container info-page__links"><a href="/contacts/">Связаться с поддержкой</a></div>
 </section>

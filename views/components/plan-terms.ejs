@@ -1,0 +1,15 @@
+<div class="rich">
+    <% if (plan.terms.type === 'combo') { %>
+        <%- include('paragraphs', { paragraphs: conditions.combo.intro }) %>
+        <ul>
+            <% const prices = [plan.price, ...plan.terms.prices]; %>
+            <% for (const [index, rate] of conditions.combo.rates.entries()) { %>
+                <li><strong><%= prices[index] %> ₽/мес</strong>, <%= rate %></li>
+            <% } %>
+        </ul>
+        <%- include('paragraphs', { paragraphs: conditions.combo.contacts }) %>
+    <% } else { %>
+        <%- include('paragraphs', { paragraphs: conditions.social }) %>
+        <p><%= plan.terms.renewal %></p>
+    <% } %>
+</div>

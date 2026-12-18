@@ -1,0 +1,7 @@
+<%- include('../components/info-page-heading', { parent: { title: 'Кабельное ТВ', url: '/private/tv/' }, title }) %>
+<section class="container block">
+    <% for (const group of channels) { %>
+        <h2 class="group-title"><%= group.title %></h2>
+        <%- include('../components/channel-grid', { items: group.items }) %>
+    <% } %>
+</section>

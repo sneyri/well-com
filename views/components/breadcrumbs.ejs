@@ -1,7 +1,7 @@
-<nav class="breadcrumbs" aria-label="Хлебные крошки">
+<nav class="breadcrumbs container" aria-label="Хлебные крошки">
     <ol class="breadcrumbs__list">
         <li class="breadcrumbs__item"><a href="/">Главная</a></li>
-        <% if (parent) { %>
+        <% if (parent && parent.title !== title && parent.url !== currentPath + '/') { %>
             <li class="breadcrumbs__item"><a href="<%= parent.url %>"><%= parent.title %></a></li>
         <% } %>
         <li class="breadcrumbs__item" aria-current="page"><%= title %></li>

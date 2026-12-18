@@ -14,14 +14,20 @@
     --color-background-muted: #f7f7f7;
     --color-text: #0e0e0e;
     --color-text-muted: #505050;
-    --color-text-secondary: #666;
+    --color-text-secondary: #6c6c6c;
     --color-border: #e0e0e0;
     --color-link: var(--color-text);
     --color-link-hover: var(--color-text-muted);
-    --color-footer-link-hover: var(--color-primary);
+    --color-footer-link-hover: #2bb150;
+    --color-action-link: #007bad;
+    --gradient-hover: linear-gradient(285deg, var(--color-accent) 33%, var(--color-secondary) 118%);
+    --radius-panel: 20px;
+    --radius-button: 10px;
+    --surface: #f3f6f9;
+    --ink: #14233c;
     --opacity-action-hover: 0.8;
 
-    --font-family-base: Arial, Helvetica, sans-serif;
+    --font-family-base: Well, Helvetica, Arial, sans-serif;
     --font-size-page-title: clamp(24px, 4vw, 36px);
     --font-weight-semibold: 600;
 
@@ -29,8 +35,8 @@
     --space-md: 16px;
     --space-lg: 24px;
     --space-xl: 32px;
-    --container-max-width: 1200px;
-    --container-gutter: 12px;
+    --container-max-width: 92%;
+    --container-gutter: 20px;
     
     --radius-md: 12px;
     --radius-lg: 15px;

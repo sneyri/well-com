@@ -1,0 +1,44 @@
+<% if (page.steps) { %>
+    <section class="container block">
+        <h2 class="section-title"><%= page.steps.title %></h2>
+        <%- include('sequence', { variant: 'steps', items: page.steps.items }) %>
+        <%- include('paragraphs', { paragraphs: page.steps.after }) %>
+    </section>
+<% } %>
+<% if (page.info) { %>
+    <section class="container block" id="info">
+        <% if (page.info.title) { %>
+            <h2 class="section-title"><%= page.info.title %></h2>
+        <% } %>
+        <div class="feature">
+            <% if (page.info.image) { %>
+                <img src="<%= page.info.image %>" alt="">
+            <% } %>
+            <div class="rich">
+                <% if (page.info.paragraphs) { %>
+                    <%- include('paragraphs', { paragraphs: page.info.paragraphs }) %>
+                <% } else if (page.info.sections) { %>
+                    <% for (const section of page.info.sections) { %>
+                        <h3><%= section.title %></h3>
+                        <% for (const item of section.items) { %>
+                            <p><img src="<%= item.icon %>" alt=""><%= item.text %></p>
+                        <% } %>
+                    <% } %>
+                <% } %>
+            </div>
+        </div>
+    </section>
+<% } %>
+<% if (page.app) { %>
+    <section class="container block">
+        <h2 class="section-title"><%= page.app.title %></h2>
+        <div class="stores">
+            <% for (const store of page.app.links) { %>
+                <a href="<%= store.url %>" aria-label="<%= new URL(store.url).hostname %>">
+                    <img src="<%= store.qr %>" alt="">
+                    <img src="<%= store.badge %>" alt="">
+                </a>
+            <% } %>
+        </div>
+    </section>
+<% } %>

@@ -1,0 +1,10 @@
+<% for (const paragraph of paragraphs) { %>
+    <% if (typeof paragraph === 'string') { %>
+        <p><%= paragraph %></p>
+    <% } else { %>
+        <p>
+            <%= paragraph.text %>
+            <a href="<%= paragraph.link.url %>"><%= paragraph.link.title %></a><%= paragraph.after %>
+        </p>
+    <% } %>
+<% } %>

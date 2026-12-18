@@ -1,0 +1,16 @@
+<form class="dialog__form" action="/applications/" method="post">
+    <input type="hidden" name="subject" value="<%= subject %>">
+    <input type="hidden" name="source" value="<%= currentPath %>">
+    <input name="name" aria-label="Имя" placeholder="Имя" autocomplete="name" maxlength="100" pattern="(?=.*\S)[^&lt;&gt;]+" required>
+    <input type="tel" name="phone" aria-label="Телефон" placeholder="Телефон" autocomplete="tel" maxlength="25"
+        pattern="(?:\+7|8)(?:[\s\(\)\-]*[0-9]){10}" title="+7 (999) 123-45-67" required>
+    <% if (typeof applicant !== 'undefined' && applicant) { %>
+        <input type="email" name="email" aria-label="Электронная почта" placeholder="Электронная почта" maxlength="200" pattern=".+@.+\..+">
+        <textarea name="message" aria-label="О себе" placeholder="О себе" maxlength="2000"></textarea>
+    <% } %>
+    <button class="btn" type="submit">Отправить заявку</button>
+    <label class="dialog__consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>Согласен с <a href="/confidentiality/" target="_blank" rel="noopener">условиями использования</a> и на обработку персональных данных</span>
+    </label>
+</form>

@@ -1,0 +1,16 @@
+{
+    "/help/internet/sposoby-oplaty/": {
+        "title": "Способы оплаты услуги Интернет"
+    },
+    "/help/televidenie/sposoby-oplaty-tv/": {
+        "title": "Способы оплаты услуги Телевидение",
+        "television": true
+    },
+    "/help/umnyy-domofon/sposoby-oplaty-domofon/": {
+        "title": "Способы оплаты услуги Умный домофон",
+        "intro": "Услуга «Росдомофон.Твой умный дом», Вы производите оплату как услугу интернет следующими способами:"
+    },
+    "/help/videonablyudenie/sposoby-oplaty-video/": {
+        "title": "Способы оплаты"
+    }
+}

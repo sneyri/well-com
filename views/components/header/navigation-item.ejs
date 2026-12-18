@@ -1,15 +1,16 @@
+<% const active = currentPath + '/' === item.url || currentPath.startsWith(item.url); %>
 <li class="navigation__element">
-    <% if (item.url) { %>
-        <a href="<%= item.url %>"
-            class="navigation__link<%= currentPath === (item.url.replace(/\/+$/, '') || '/') ? ' navigation__link--active' : '' %>">
-            <%= item.title %>
-        </a>
-    <% } else { %>
-        <span class="navigation__link"><%= item.title %></span>
-    <% } %>
+    <a href="<%= item.url %>" class="navigation__link<%= active ? ' navigation__link--active' : '' %>"
+        <%= currentPath + '/' === item.url ? 'aria-current=page' : '' %>>
+        <% if (item.icon) { %>
+            <span class="navigation__icon" aria-hidden="true" style="--icon: url('<%= item.icon %>')"></span>
+        <% } %>
+        <%= item.title %>
+    </a>
 
-    <% if (item.children?.length > 0) { %>
-        <ul class="navigation__list">
+    <% if (item.children?.length) { %>
+        <button class="nav-toggle" type="button" aria-label="Подменю — <%= item.title %>" aria-expanded="false"></button>
+        <ul class="submenu<%= item.wide ? ' submenu--wide' : '' %>">
             <% for (const child of item.children) { %>
                 <%- include('./navigation-item', { item: child }) %>
             <% } %>

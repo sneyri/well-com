@@ -1,0 +1,33 @@
+<% if (!detail) { %>
+    <img class="banner" src="<%= job.image %>" alt="">
+<% } %>
+<% const parent = detail ? { title: 'Вакансии', url: '/about/vacancy/' } : { title: 'О компании', url: '/about/' }; %>
+<%- include('../components/breadcrumbs', { parent, title }) %>
+<section class="container block jobs">
+    <div>
+        <h1 class="section-title"><%= detail ? job.title : 'Открытые вакансии' %></h1>
+        <% if (detail) { %>
+            <% for (const section of job.sections) { %>
+                <section class="rich">
+                    <h2><%= section.title %></h2>
+                    <ul>
+                        <% for (const item of section.items) { %>
+                            <li><%= item %></li>
+                        <% } %>
+                    </ul>
+                </section>
+            <% } %>
+        <% } else { %>
+            <article>
+                <h2><a href="<%= job.url %>"><%= job.title %></a></h2>
+                <p><%= job.salary %></p>
+                <a class="btn" href="<%= job.url %>">Подробнее</a>
+            </article>
+        <% } %>
+        <div class="info-page__links"><a href="/contacts/">Связаться с компанией</a></div>
+    </div>
+    <div class="form-card">
+        <h2 class="dialog__title">Откликнуться на вакансию</h2>
+        <%- include('../components/form', { subject: job.title, applicant: true }) %>
+    </div>
+</section>

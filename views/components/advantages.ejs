@@ -1,0 +1,13 @@
+<section class="container advantages" id="advantages">
+    <h2 class="section-title"><%= advantages.title %></h2>
+    <ul class="benefits">
+        <% for (const benefit of advantages.items) { %>
+            <li>
+                <% if (benefit.image) { %>
+                    <img src="<%= benefit.image %>" alt="">
+                <% } %>
+                <%= benefit.text %>
+            </li>
+        <% } %>
+    </ul>
+</section>

@@ -30,8 +30,139 @@ a:hover {
 
 button {
     border: none;
+    background: none;
+    color: inherit;
 }
 
 button:hover {
     cursor: pointer;
+}
+
+@font-face {
+    font-family: Well;
+    src: url(/fonts/HelveticaRegular.woff);
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Well;
+    src: url(/fonts/HelveticaMedium.woff);
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Well;
+    src: url(/fonts/HelveticaBold.woff);
+    font-weight: 700;
+    font-display: swap;
+}
+
+img {
+    max-width: 100%;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 12px 24px;
+    border-radius: var(--radius-button);
+    background: var(--gradient-primary);
+    color: var(--ink);
+    font-weight: var(--font-weight-semibold);
+    transition: box-shadow var(--transition-fast);
+}
+
+.btn:hover, .btn:focus-visible {
+    color: var(--ink);
+    background: var(--gradient-hover);
+    box-shadow: 0 12px 30px #64d4db45;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+.section-title {
+    font-size: clamp(26px, 3.6vw, 50px);
+    line-height: 1.35;
+}
+
+.section-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+.section-head h2 {
+    margin-right: auto;
+}
+
+.btn--arrow {
+    min-height: 38px;
+    padding: var(--space-sm) 18px;
+    font-size: 15px;
+}
+
+.btn--arrow::before {
+    content: "›";
+    font-size: 22px;
+    line-height: .8;
+}
+
+.breadcrumbs a:hover, .rich a, .terms-link {
+    color: var(--color-action-link);
+    text-decoration: underline;
+}
+
+.block {
+    padding-block: clamp(28px, 4vw, 60px);
+}
+
+.group-title {
+    margin: 36px 0 20px;
+    font-size: clamp(22px, 2vw, 30px);
+}
+
+.rich {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.rich :is(ol, ul) {
+    padding-left: var(--space-lg);
+}
+
+.rich :is(p, div, ul, ol, h3, h4) + * {
+    margin-top: 12px;
+}
+
+.rich img {
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+summary {
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+@media (width <= 768px) {
+    .section-head {
+        margin-bottom: 28px;
+    }
+
+    .section-head:has(a) {
+        flex-wrap: wrap;
+    }
 }

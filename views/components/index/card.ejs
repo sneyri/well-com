@@ -1,5 +1,19 @@
-<a class="private-card" href="<%= card.url %>">
-    <div class="private-card__background" style="background-color: <%= card.color %>" aria-hidden="true"></div>
-    <h3><%= card.title %></h3>
-    <span class="private-card__action">Подробнее</span>
-</a>
+<% if (variant === 'tile') { %>
+    <a href="<%= card.url %>" style="--photo: url('<%= card.image %>')"><%= card.title %></a>
+<% } else if (variant === 'stock') { %>
+    <article class="service-card" style="--photo: url('<%= card.image %>')">
+        <time><%= card.date %></time>
+        <h2><%= card.title %></h2>
+        <p><%= card.description %></p>
+    </article>
+<% } else { %>
+    <% const compact = variant === 'private' || variant === 'family'; %>
+    <a class="service-card<%= compact ? ' private-card' : '' %>" href="<%= card.url %>"
+        style="--photo: url('<%= compact ? card.image : card.detailImage || card.image %>')">
+        <h3><%= card.title %></h3>
+        <% if (variant !== 'private') { %>
+            <p><%= card.description %></p>
+        <% } %>
+        <span class="btn btn--arrow">Подробнее</span>
+    </a>
+<% } %>

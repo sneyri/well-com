@@ -1,24 +1,33 @@
-<section class="info-page">
-    <%- include('../components/info-page-heading', { parent: null, title }) %>
-
+<%- include('../components/breadcrumbs', { parent: null, title }) %>
+<section class="container block contacts">
+    <h1 class="section-title"><%= title %></h1>
+    <p>Вэллком</p>
     <dl class="info-page__contacts">
         <div>
-            <dt>Адрес</dt>
-            <dd><%= page.region %>, <%= contacts.location %></dd>
+            <dt><img src="/img/map-marker.svg" alt="Адрес"></dt>
+            <dd><a href="#map"><%= page.region %>, <%= contacts.location %></a></dd>
         </div>
         <div>
-            <dt>Часы работы</dt>
+            <dt><img src="/img/time.svg" alt="Часы работы"></dt>
             <dd><%= page.hours %></dd>
         </div>
         <div>
-            <dt>Телефон</dt>
+            <dt><img src="/img/whatsapp.svg" alt="Телефон"></dt>
             <dd><a href="tel:<%= contacts.phone %>"><%= contacts.phoneDisplay %></a></dd>
         </div>
         <div>
-            <dt>Электронная почта</dt>
+            <dt><img src="/img/email.svg" alt="Электронная почта"></dt>
             <dd><a href="mailto:<%= contacts.email %>"><%= contacts.email %></a></dd>
         </div>
     </dl>
-
-    <button class="header__contact-btn" type="button" data-dialog-title="Заказать звонок">Заказать звонок</button>
+    <h2>Мы в соц сетях</h2>
+    <%- include('../components/social-links', { links: socialLinks.footer.concat(socialLinks.contacts) }) %>
+    <div class="office">
+        <% for (const photo of page.photos) { %>
+            <a href="<%= photo %>"><img src="<%= photo %>" alt="Офис ВЭЛЛКОМ в Лыткарине"></a>
+        <% } %>
+    </div>
+    <iframe id="map" title="ВЭЛЛКОМ на карте Лыткарина" loading="lazy"
+        src="https://yandex.ru/map-widget/v1/?ll=<%= page.coordinates %>&amp;z=17&amp;pt=<%= page.coordinates %>,pm2blm"></iframe>
+    <a class="terms-link" href="https://yandex.ru/maps/?ll=<%= page.coordinates %>&amp;z=17&amp;pt=<%= page.coordinates %>,pm2blm">Открыть в Яндекс Картах</a>
 </section>

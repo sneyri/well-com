@@ -1,0 +1,9 @@
+<ol class="<%= variant %>">
+    <% for (const item of items) { %>
+        <% if (variant === 'timeline') { %>
+            <li><strong><%= item.year %></strong><%= item.text %></li>
+        <% } else { %>
+            <li class="rich"><%= item %></li>
+        <% } %>
+    <% } %>
+</ol>

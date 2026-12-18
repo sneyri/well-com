@@ -1,0 +1,33 @@
+{
+    "slides": [
+        "/images/site/0832265-wellcomm.webp",
+        "/images/site/d19ad1c-shutterstock_1853589265.webp",
+        "/images/site/c68f239-wellcomm1.webp",
+        "/images/site/4f35037-wellcomm3.webp"
+    ],
+    "advantages": {
+        "title": "Преимущества нашей компании",
+        "items": [
+            {
+                "image": "/images/site/357bab7-planetOrbit.svg",
+                "text": "20 лет вместе с вами"
+            },
+            {
+                "image": "/images/site/637e448-clients.svg",
+                "text": "Клиентоориентированность"
+            },
+            {
+                "image": "/images/site/3c064b8-PCCard.svg",
+                "text": "Широкий выбор услуг"
+            },
+            {
+                "image": "/images/site/27580b1-deal.svg",
+                "text": "Команда профессионалов"
+            },
+            {
+                "image": "/images/site/0c23b41-doneCheck.svg",
+                "text": "Ответственный подход к задачам"
+            }
+        ]
+    }
+}

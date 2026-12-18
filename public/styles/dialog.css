@@ -1,63 +1,118 @@
-.dialog {
-    position: fixed;
-    inset: 0;
+dialog {
     margin: auto;
-    width: min(400px, 90%);
-    padding: 30px;
-
-    background: var(--color-background);
-    border: none;
-    border-radius: var(--radius-lg);
+    border: 0;
+    color: var(--ink);
+    max-height: 92dvh;
 }
 
-.dialog::backdrop {
-    background: rgba(0, 0, 0, 0.5);
+dialog::backdrop {
+    background: rgb(20 35 60 / 45%);
+    backdrop-filter: blur(3px);
+}
+
+.dialog, .form-card {
+    background: var(--color-white);
+    color: var(--ink);
+    width: min(440px, 100%);
+    border-radius: 24px;
+    padding: clamp(22px, 3vw, 36px);
+    box-shadow: 0 24px 60px #14233c24;
+}
+
+.dialog__title {
+    padding-right: 36px;
+    margin-bottom: 22px;
+    font-size: 24px;
 }
 
 .dialog__close-btn {
     position: absolute;
-    top: 10px;
-    right: 15px;
-
-    background: none;
-    font-size: 24px;
+    top: 18px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--surface);
+    font-size: 23px;
 }
 
 .dialog__form {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: var(--space-md);
-    margin-top: 20px;
 }
 
-.dialog__field {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.dialog__field input {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px;
+.dialog__form > input, .dialog__form textarea {
+    padding: 17px;
     border: 1px solid var(--color-border);
-    border-radius: 10px;
+    color: var(--ink);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    width: 100%;
+    min-width: 0;
 }
 
 .dialog__consent {
     display: flex;
-    align-items: flex-start;
-    gap: var(--space-sm);
+    align-items: start;
+    gap: 9px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.dialog__form input[type=checkbox] {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    accent-color: var(--color-primary);
+}
+
+.dialog__form a, .cookie a {
+    text-decoration: underline;
+    color: var(--color-action-link);
+}
+
+.dialog__form input::placeholder, .dialog__form textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+}
+
+.cookie {
+    width: 100%;
+    max-width: none;
+    padding: 12px;
     font-size: 14px;
 }
 
-.dialog__submit-btn {
-    background: var(--color-primary);
-    color: var(--color-white);
-    padding: 12px var(--space-md);
-    border-radius: var(--radius-lg);
+.cookie::backdrop {
+    background: #0008;
+    backdrop-filter: none;
 }
 
-.dialog__submit-btn:hover {
-    background: var(--gradient-primary);
+.cookie .btn {
+    display: block;
+    margin: 20px auto 4px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.btn.scroll-up {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 4;
+    padding: 14px;
+    border-radius: 50%;
+    width: 50px;
+}
+
+.scroll-up img {
+    width: 20px;
+}
+
+.dialog__selection {
+    margin-bottom: 18px;
+}
+
+.dialog.terms {
+    width: min(620px, 95%);
 }

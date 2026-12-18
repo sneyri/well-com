@@ -14,9 +14,9 @@ app.locals.contacts = loadJson('contacts');
 app.locals.socialLinks = loadJson('social-links');
 
 app.use(express.static(fileURLToPath(new URL('../public', import.meta.url))));
-app.use(express.urlencoded({ extended: false }))
 
 app.set('view engine', 'ejs');
+app.set('applicationsDirectory', fileURLToPath(new URL('../storage/applications/', import.meta.url)));
 app.set('views', fileURLToPath(new URL('../views', import.meta.url)));
 
 app.use(expressLayouts);
@@ -28,7 +28,7 @@ app.use((req, res, next) => {
 });
 
 app.use('/', pagesRouter);
-app.use('/applications', applicationRouter);
+app.use('/applications', express.urlencoded({ extended: false, limit: '32kb', parameterLimit: 20 }), applicationRouter);
 
 app.use(notFound);
 app.use(errorHandler);

@@ -1,0 +1,18 @@
+<section class="intro <%= page.short ? 'intro--short' : '' %>" id="main" style="--photo: url('<%= page.hero.image %>')">
+    <div class="container intro__inner">
+        <div>
+            <h1><%= page.hero.title %></h1>
+            <% if (page.hero.description) { %>
+                <p><%= page.hero.description %></p>
+            <% } %>
+            <button class="btn" data-dialog-title="<%= title %>"><%= page.hero.button || 'Подключить' %></button>
+        </div>
+        <% if (landing || business || page.catalog) { %>
+            <div class="form-card">
+                <h2 class="dialog__title">Оформить заявку</h2>
+                <%- include('form', { subject: title }) %>
+            </div>
+        <% } %>
+    </div>
+</section>
+<%- include('breadcrumbs', { parent, title }) %>

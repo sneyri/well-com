@@ -1,0 +1,32 @@
+<article class="plan" data-base="<%= plan.price %>">
+    <h3><%= plan.name %></h3>
+    <% if (plan.terms) { %>
+        <button class="terms-link" data-open="terms-<%= id %>">Условия тарифа</button>
+        <dialog class="dialog terms" id="terms-<%= id %>">
+            <button class="dialog__close-btn" aria-label="Закрыть окно" data-close>×</button>
+            <h3 class="dialog__title"><%= plan.name %></h3>
+            <%- include('plan-terms', { plan, conditions }) %>
+        </dialog>
+    <% } %>
+    <% if (plan.list) { %>
+        <a class="terms-link" href="<%= plan.list %>">Прайс-лист</a>
+    <% } %>
+    <% if (plan.facts.length) { %>
+        <ul>
+            <% for (const fact of plan.facts) { %>
+                <li><%= fact %></li>
+            <% } %>
+        </ul>
+    <% } %>
+    <% for (const option of plan.options) { %>
+        <label title="<%= option.hint || '' %>">
+            <input type="<%= option.type || 'checkbox' %>" name="option-<%= id %>"
+                <%= option.selected ? 'checked' : '' %> data-name="<%= option.name %>" value="<%= option.price %>">
+            <%= option.name %>
+            <span><%= option.price %> ₽/мес</span>
+        </label>
+    <% } %>
+    <button class="btn" data-dialog-title="<%= plan.name %>">
+        Подключить <%= plan.prefix %> <span aria-live="polite"><output><%= plan.initial ?? plan.price %></output> ₽/мес</span>
+    </button>
+</article>

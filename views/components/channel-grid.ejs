@@ -1,0 +1,8 @@
+<ul class="channel-grid">
+    <% for (const item of items) { %>
+        <li title="<%= item.description %>">
+            <img src="<%= item.image %>" alt="">
+            <%= item.title %>
+        </li>
+    <% } %>
+</ul>

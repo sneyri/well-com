@@ -1,1 +1,3 @@
-<h1>Для частных лиц</h1>
+<%- include('../components/intro') %>
+<%- include('../components/advantages', { advantages: page.advantages }) %>
+<%- include('../components/cards', { heading: page.hero.title, cards: page.cards, variant: 'family' }) %>

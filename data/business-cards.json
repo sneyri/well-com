@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Интернет для бизнеса",
+        "description": "Надёжный скоростной интернет с учётом специфики вашего бизнеса",
+        "image": "/images/site/dcfc15f-previewBInternet.webp",
+        "url": "/dlya-businessa/internet-dlya-biznesa/"
+    },
+    {
+        "title": "Автоматизация бизнеса",
+        "description": "Мы успешно работаем на рынке IT, предоставляя услуги по автоматизации бизнес-процессов предприятий.",
+        "image": "/images/site/6a3cae1-previewITS.webp",
+        "url": "https://wellcom-its.ru/"
+    },
+    {
+        "title": "Аренда каналов связи",
+        "description": "Предоставляем выделенные каналы связи на базе современных технологий и волоконно-оптической инфраструктуры",
+        "image": "/images/site/f1d008f-previewArenda.webp",
+        "url": "/dlya-businessa/arenda-kanalov-svyazi/"
+    },
+    {
+        "title": "СМР и ПИР в слаботочных системах",
+        "description": "Мы выполняем полный комплекс работ по внедрению слаботочных систем: проектирование, монтаж, пуско-наладку и сдачу объекта.",
+        "image": "/images/site/7b6b3d2-previewSMR.webp",
+        "url": "/dlya-businessa/smr/"
+    }
+]

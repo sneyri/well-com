@@ -1,1 +1,35 @@
-<h1>Для бизнеса</h1>
+<%- include('../components/intro') %>
+<%- include('../components/anchors', { anchors: page.anchors }) %>
+<%- include('../components/advantages', { advantages: page.advantages }) %>
+
+<% if (page.plans) { %>
+    <%- include('../components/plans') %>
+    <div class="container">
+        <details class="special">
+            <summary>Специальный</summary>
+            <p><%= page.special %></p>
+            <button class="btn" data-dialog-title="Специальный">Подключить</button>
+        </details>
+    </div>
+<% } %>
+
+<%- include('../components/details') %>
+<% if (page.tabs) { %>
+    <section class="container block" data-tabs>
+        <%- include('../components/tabs', { tabs: page.tabs }) %>
+        <% for (const [index, tab] of page.tabs.entries()) { %>
+            <div class="related" data-panel <%= index ? 'hidden' : '' %>>
+                <%- include('../components/links', { links: tab.links }) %>
+            </div>
+        <% } %>
+    </section>
+<% } %>
+<% if (page.related) { %>
+    <section class="container block">
+        <h2 class="section-title"><%= page.related.title %></h2>
+        <div class="related">
+            <%- include('../components/links', { links: page.related.links }) %>
+        </div>
+    </section>
+<% } %>
+<%- include('../components/cards', { heading: landing ? page.hero.title : 'Другие услуги', cards: page.cards, variant: landing ? 'business' : 'services' }) %>

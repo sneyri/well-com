@@ -1,15 +1,22 @@
-<section class="info-page">
-    <%- include('../components/info-page-heading', { parent, title }) %>
-
-    <% if (page.description) { %>
-        <p class="info-page__intro"><%= page.description %></p>
-    <% } %>
-
-    <% if (page.links?.length) { %>
-        <ul class="info-page__links">
-            <% for (const link of page.links) { %>
-                <li><a href="<%= link.url %>"><%= link.title %></a></li>
-            <% } %>
-        </ul>
-    <% } %>
-</section>
+<%- include('../components/intro') %>
+<%- include('../components/plans') %>
+<% if (page.advantages.items.length) { %>
+    <%- include('../components/advantages', { advantages: page.advantages }) %>
+<% } %>
+<%- include('../components/details') %>
+<% if (page.cards.length) { %>
+    <%- include('../components/cards', { heading: 'Другие услуги', cards: page.cards, variant: 'services' }) %>
+<% } %>
+<% if (page.channels) { %>
+    <section class="container block">
+        <div class="section-head">
+            <h2 class="section-title">Каналы</h2>
+            <a class="btn" href="/channels/">Все каналы</a>
+        </div>
+        <%- include('../components/channel-grid', { items: channels[0].items.slice(0, 8) }) %>
+    </section>
+<% } %>
+<% if (page.links) { %>
+    <nav class="container info-page__links"><%- include('../components/links', { links: page.links }) %></nav>
+<% } %>
+<%- include('../components/questions', { questions: page.questions, heading: 'Частые вопросы' }) %>

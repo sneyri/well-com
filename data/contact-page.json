@@ -1,4 +1,11 @@
 {
     "region": "Россия, Московская область",
-    "hours": "Ежедневно с 09:00 до 21:00, без перерыва"
+    "hours": "Ежедневно с 09:00 до 21:00, без перерыва",
+    "photos": [
+        "/images/site/01287e6-company.webp",
+        "/images/site/409c337-1x_1xMQ_IMG_20231228_WA0000.jpg",
+        "/images/site/76cb4bc-1x_1xMQ_20231227_172719.jpg",
+        "/images/site/f977ef9-1x_1xMQ_20231227_172937.jpg"
+    ],
+    "coordinates": "37.899798,55.577594"
 }

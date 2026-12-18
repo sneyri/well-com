@@ -1,0 +1,5 @@
+<div class="tabs">
+    <% for (const [index, tab] of tabs.entries()) { %>
+        <button type="button" data-tab aria-pressed="<%= index === 0 %>"><%= tab.title %></button>
+    <% } %>
+</div>

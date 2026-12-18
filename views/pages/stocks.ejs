@@ -1,0 +1,8 @@
+<%- include('../components/info-page-heading', { parent: { title: 'Для частных лиц', url: '/private/' }, title }) %>
+<section class="container block">
+    <div class="stock-grid">
+        <% for (const stock of stocks) { %>
+            <%- include('../components/index/card', { card: stock, variant: 'stock' }) %>
+        <% } %>
+    </div>
+</section>

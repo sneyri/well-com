@@ -1,1 +1,37 @@
-<h1>Компания</h1>
+<%- include('../components/breadcrumbs', { parent: null, title }) %>
+<%- include('../components/anchors', { anchors: page.anchors }) %>
+<section class="container feature block company" id="about">
+    <div>
+        <h1 class="section-title"><%= title %></h1>
+        <div class="rich"><%- include('../components/paragraphs', { paragraphs: page.paragraphs }) %></div>
+        <details>
+            <summary>Реквизиты</summary>
+            <div class="rich"><%- include('../components/paragraphs', { paragraphs: page.requisites }) %></div>
+        </details>
+        <strong>Мы в соц сетях</strong>
+        <%- include('../components/social-links', { links: socialLinks.footer }) %>
+    </div>
+    <img src="<%= page.image %>" alt="Офис ВЭЛЛКОМ">
+</section>
+<%- include('../components/advantages', { advantages: home.advantages }) %>
+<section class="container block">
+    <h2 class="section-title">Услуги</h2>
+    <% for (const group of [{ title: 'Для частных лиц', cards: privateCards }, { title: 'Для бизнеса', cards: businessCards }]) { %>
+        <h3 class="group-title"><%= group.title %></h3>
+        <div class="tiles">
+            <% for (const card of group.cards) { %>
+                <%- include('../components/index/card', { card, variant: 'tile' }) %>
+            <% } %>
+        </div>
+    <% } %>
+</section>
+<section class="container block" id="history">
+    <h2 class="section-title">История развития</h2>
+    <%- include('../components/sequence', { variant: 'timeline', items: page.history }) %>
+</section>
+<section class="container block" id="docs">
+    <h2 class="section-title">Документы</h2>
+    <div class="documents">
+        <%- include('../components/links', { links: page.documents }) %>
+    </div>
+</section>

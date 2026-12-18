@@ -1,7 +1,33 @@
 [
-    { "title": "Вэллкомбо", "url": "/private/wellcombo/", "color": "#8983ff" },
-    { "title": "Интернет", "url": "/private/internet/", "color": "#ffb4fa" },
-    { "title": "Кабельное ТВ в квартиру", "url": "/private/tv/", "color": "#88d4ff" },
-    { "title": "Умный домофон", "url": "/private/domofon/", "color": "#ffb080" },
-    { "title": "Видеонаблюдение", "url": "/private/videonablyudenie/", "color": "#8983ff" }
+    {
+        "title": "Вэллкомбо",
+        "url": "/private/wellcombo/",
+        "image": "/images/site/1af4907-High_Speed-Internet-Home-Office.png",
+        "description": "- Скорость до 1 Гб\n- Бесплатное подключение\n- Стабильный сигнал\n- Бесплатная блокировка\n- Удобные способы оплаты\n- Круглосуточный Call-center"
+    },
+    {
+        "title": "Интернет",
+        "url": "/private/internet/",
+        "image": "/images/site/b537698-previewInternet.webp",
+        "description": "- Скорость до 1 Гб\n- Бесплатное подключение\n- Стабильный сигнал\n- Бесплатная блокировка\n- Удобные способы оплаты\n- Круглосуточный Call-center",
+        "detailImage": "/images/site/4ee28bd-previewInternet.webp"
+    },
+    {
+        "title": "Кабельное ТВ в квартиру",
+        "url": "/private/tv/",
+        "image": "/images/site/3dc27ee-previewTV.webp",
+        "description": "- Стабильный сигнал\n- Более 100 каналов\n- Каждый найдёт своё\n- Аналог / Цифровое / HD / Радио"
+    },
+    {
+        "title": "Умный домофон",
+        "url": "/private/domofon/",
+        "image": "/images/site/0ecc412-previewDomofon.webp",
+        "description": "Домофон в твоём смартфоне\n- Смотри, кто пришёл в своём смартфоне\n- Открывай дверь с телефона\n- Смотри камеру домофона в реальном времени"
+    },
+    {
+        "title": "Видеонаблюдение",
+        "url": "/private/videonablyudenie/",
+        "image": "/images/site/642006b-previewVideo.webp",
+        "description": "- \"Кто пришёл?\" и \"Что с машиной?\"\n- Запись и Online-трансляция\n- Наблюдайте из любой точки мира\n- 5-ти дневный Архив видеозаписи в защищённом облаке"
+    }
 ]

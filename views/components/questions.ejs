@@ -1,0 +1,22 @@
+<% if (questions.length) { %>
+    <section class="questions">
+        <div class="container">
+            <h2 class="section-title"><%= heading %></h2>
+            <div class="faq">
+                <% for (const topic of questions) { %>
+                    <details class="faq__item">
+                        <summary class="faq__question"><%= topic.question %></summary>
+                        <% if (topic.payment) { %>
+                            <div class="faq__answer rich">
+                                <%- include('paragraphs', { paragraphs: paymentSummary }) %>
+                                <a href="<%= topic.payment %>">Подробнее</a>
+                            </div>
+                        <% } else { %>
+                            <p class="faq__answer rich"><%= topic.answer %></p>
+                        <% } %>
+                    </details>
+                <% } %>
+            </div>
+        </div>
+    </section>
+<% } %>

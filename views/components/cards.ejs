@@ -1,0 +1,17 @@
+<section class="cards-section cards-section--<%= variant %>" id="<%= variant === 'business' ? 'services' : variant %>">
+    <div class="container">
+        <div class="section-head">
+            <h2 class="section-title"><%= heading %></h2>
+            <% if (variant === 'services') { %>
+                <button class="prev" aria-label="Предыдущая услуга">‹</button>
+                <button class="next" aria-label="Следующая услуга">›</button>
+            <% } %>
+        </div>
+        <div class="cards cards--<%= variant %>">
+            <% for (const card of cards) { %>
+                <%- include('index/card', { card }) %>
+            <% } %>
+        </div>
+    </div>
+</section>
+

@@ -19,26 +19,10 @@
     gap: 10px;
 
     padding: 20px 20px 20px 40px;
-    margin-bottom: 24px;
+    margin-bottom: var(--space-lg);
 
     background: #fff1f1;
     border: 1px solid #ffcaca;
     border-radius: var(--radius-md);
     color: #b91c1c;
-}
-
-.application-error a {
-    display: inline-block;
-    padding: 12px var(--space-lg);
-
-    background: var(--color-primary);
-    color: var(--color-white);
-    border-radius: var(--radius-md);
-
-    text-decoration: none;
-    transition: opacity var(--transition-fast);
-}
-
-.application-error a:hover {
-    opacity: var(--opacity-action-hover);
 }

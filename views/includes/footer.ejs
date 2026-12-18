@@ -1,7 +1,7 @@
 <footer class="footer">
     <div class="container">
         <div class="footer__contacts">
-            <img class="footer__image" src="/images/logo.svg" alt="ВЭЛЛКОМ">
+            <a href="/"><img class="footer__image" src="/images/logo.svg" alt="ВЭЛЛКОМ"></a>
 
             <span><%= contacts.location %></span>
 
@@ -13,32 +13,23 @@
                 <%= contacts.email %>
             </a>
 
-            
-
             <%- include('../components/social-links', { links: socialLinks.footer }) %>
 
-            <a href="https://lk.well-comm.ru/">
+            <a href="https://lk.well-comm.ru/#/">
+                <img src="/img/svg_face2.svg" width="19" alt="">
                 Личный кабинет
             </a>
         </div>
 
         <%
-            const footerOrder = [
-                "Для частных лиц",
-                "Для бизнеса",
-                "Компания"
-            ];
-
-            const footerItems = footerOrder
-                .map(title => navigations.find(item => item.title === title))
-                .filter(Boolean);
+            const footerItems = navigations.filter(item => item.children).sort((left, right) => left.order - right.order);
         %>
 
         <% for (const item of footerItems) { %>
             <%- include('../components/footer/footer-block', { item }) %>
         <% } %>
 
-        <div class="copirite">
+        <div class="copyright">
             <span>2005-2026 © Все права защищены</span>
         </div>
     </div>

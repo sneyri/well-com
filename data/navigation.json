@@ -5,77 +5,98 @@
         "children": [
             {
                 "title": "Контакты",
-                "url": "/contacts/"
+                "url": "/contacts/",
+                "icon": "/images/menu/contacts.svg"
             },
             {
                 "title": "Вакансии",
-                "url": "/about/vacancy/"
+                "url": "/about/vacancy/",
+                "icon": "/images/menu/vacancy.svg"
             },
             {
                 "title": "Документы",
-                "url": "/about/documents/"
+                "url": "/about/#docs",
+                "icon": "/images/menu/docs.svg"
             }
-        ]
+        ],
+        "order": 3
     },
     {
-        "title": "Для частных лиц",
+        "title": "Частным лицам",
         "url": "/private/",
         "children": [
             {
                 "title": "Вэллкомбо",
-                "url": "/private/wellcombo/"
+                "url": "/private/wellcombo/",
+                "icon": "/images/menu/wellcombo.svg"
             },
             {
                 "title": "Интернет",
-                "url": "/private/internet/"
+                "url": "/private/internet/",
+                "icon": "/images/menu/internet.svg"
             },
             {
                 "title": "Кабельное ТВ в квартиру",
-                "url": "/private/tv/"
+                "url": "/private/tv/",
+                "icon": "/images/menu/tv.svg"
             },
             {
                 "title": "Умный домофон",
-                "url": "/private/domofon/"
+                "url": "/private/domofon/",
+                "icon": "/images/menu/domofon.svg"
             },
             {
                 "title": "Видеонаблюдение",
-                "url": "/private/videonablyudenie/"
+                "url": "/private/videonablyudenie/",
+                "icon": "/images/menu/videonablyudenie.svg"
             },
             {
                 "title": "Акции",
-                "url": "/private/promotions/"
+                "url": "/private/stocks/",
+                "icon": "/images/menu/stocks.svg"
             },
             {
                 "title": "Тарифы",
-                "url": "/private/tariffs/"
+                "url": "/private/tariffs/",
+                "icon": "/images/menu/tariffs.svg"
             },
             {
                 "title": "Социальные тарифы",
-                "url": "/private/socialnye-tarify/"
+                "url": "/private/socialnye-tarify/",
+                "icon": "/images/menu/socialnye-tarify.svg"
             }
-        ]
+        ],
+        "footer": "Для частных лиц",
+        "wide": true,
+        "order": 1
     },
     {
-        "title": "Для бизнеса",
+        "title": "Бизнесу",
         "url": "/dlya-businessa/",
         "children": [
             {
                 "title": "Интернет для бизнеса",
-                "url": "/dlya-businessa/internet-dlya-biznesa/"
+                "url": "/dlya-businessa/internet-dlya-biznesa/",
+                "icon": "/images/menu/internet-dlya-biznesa.svg"
             },
             {
                 "title": "Автоматизация бизнеса",
-                "url": "/dlya-businessa/avtomatizatsiya-biznesa/"
+                "url": "https://wellcom-its.ru/",
+                "icon": "/images/menu/wellcom-its.svg"
             },
             {
                 "title": "Аренда каналов связи",
-                "url": "/dlya-businessa/arenda-kanalov-svyazi/"
+                "url": "/dlya-businessa/arenda-kanalov-svyazi/",
+                "icon": "/images/menu/arenda-kanalov.svg"
             },
             {
                 "title": "СМР и ПИР в слаботочных системах",
-                "url": "/dlya-businessa/smr/"
+                "url": "/dlya-businessa/smr/",
+                "icon": "/images/menu/smr.svg"
             }
-        ]
+        ],
+        "footer": "Для бизнеса",
+        "order": 2
     },
     {
         "title": "Помощь",

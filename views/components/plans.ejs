@@ -1,0 +1,24 @@
+<% const hasTabs = !page.catalog && groups.length > 1; %>
+<% if (groups.length) { %>
+    <section class="container block" id="tariff" data-tabs>
+        <div class="section-head">
+            <h2 class="section-title"><%= page.catalog || business ? 'Тарифы' : 'Выберите тариф' %></h2>
+            <% if (!page.catalog && !business) { %>
+                <a class="btn" href="/private/tariffs/">Все тарифы</a>
+            <% } %>
+        </div>
+        <% if (hasTabs) { %>
+            <%- include('tabs', { tabs: groups }) %>
+        <% } %>
+        <% for (const [index, group] of groups.entries()) { %>
+            <% if (page.catalog) { %>
+                <h3 class="group-title"><%= group.title %></h3>
+            <% } %>
+            <div class="plans" data-panel <%= hasTabs && index ? 'hidden' : '' %>>
+                <% for (const plan of group.plans) { %>
+                    <%- include('plan', { plan, id: plan.id }) %>
+                <% } %>
+            </div>
+        <% } %>
+    </section>
+<% } %>
